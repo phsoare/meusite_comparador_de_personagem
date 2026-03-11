@@ -1,0 +1,176 @@
+/* Aula 2 - CSS (layout + tipografia + cards + tabela) */
+:root{
+  
+  --bg: #0b0f19;
+  --card: #121a2a;
+  --text: #e9eefc;
+  --muted: #aab6d6;
+  --accent: #6aa7ff;
+  --line: rgba(255,255,255,.12);
+}
+
+*{ box-sizing: border-box; }
+
+body{
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  background: radial-gradient(1200px 700px at 20% 0%, rgba(106,167,255,.25), transparent 55%),
+              radial-gradient(900px 600px at 90% 10%, rgba(150,106,255,.20), transparent 60%),
+              var(--bg);
+  color: var(--text);
+}
+
+.topo{
+  padding: 40px 20px;
+  background: linear-gradient(90deg, #0f172a, #1e293b);
+  box-shadow: 0 4px 20px rgba(0,0,0,.4);
+  font-size: 30px;
+}
+
+.topo h1{
+  color:#ffae00; /* dourado estilo Dragon Ball */
+  text-align: center;
+    margin: 0;
+  letter-spacing: .5px;
+  
+}
+
+.subtitulo{
+  text-align: center;
+  margin: 8px 0 0;
+  color: var(--muted);
+}
+
+.container{
+  width: min(1100px, 92vw);
+  margin: 0 auto;
+  padding: 22px 0 50px;
+}
+
+.intro{
+  margin: 10px 0 18px;
+  padding: 16px;
+  background: rgba(255,255,255,.04);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.cards{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.03));
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,.25);
+}
+
+.avatar{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-bottom: 1px solid var(--line);
+}
+
+
+.card-conteudo{
+  padding: 14px 14px 16px;
+}
+
+.nome{
+  color: #ffae00; /* dourado estilo Dragon Ball */
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.frase{
+  margin: 8px 0 12px;
+  color: var(--muted);
+}
+
+.tags{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tags li{
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: rgba(106,167,255,.10);
+  color: var(--text);
+  font-size: .9rem;
+}
+
+.comparacao{
+  margin-top: 26px;
+  padding: 16px;
+  background: rgba(255,255,255,.04);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.tabela-wrapper{
+  overflow-x: auto;
+  margin-top: 10px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+}
+
+.tabela{
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+  background: rgba(0,0,0,.15);
+}
+
+/* estrelas douradas */
+.tabela td{
+  color: #eaeae8; /* dourado */
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-shadow: 0 0 4px rgba(16, 16, 16, 0.6);
+}
+
+/* títulos da tabela */
+.tabela th{
+  color: #ffae00; /* dourado estilo Dragon Ball */
+  font-weight: bold;
+  text-shadow: 0 0 6px rgba(255,174,0,0.5);
+}
+
+.tabela thead th{
+  text-align: left;
+  background: rgba(106,167,255,.12);
+}
+
+.tabela tbody tr:hover{
+  background: rgba(255,255,255,.05);
+}
+
+.dica{
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.rodape{
+  text-align: center;
+  color: var(--muted);
+  padding: 18px 12px 28px;
+  border-top: 1px solid var(--line);
+}
+
+/* Responsivo: no celular, vira 1 coluna */
+@media (max-width: 760px){
+  .cards{ grid-template-columns: 1fr; }
+  .avatar{ height: 200px; }
+}

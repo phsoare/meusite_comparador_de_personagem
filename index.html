@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comparador de Personagens - Anime</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topo">
+    <!--Cabeçalho com título e subtítulo
+    definir classe para poder alterar os elementos mais facil no css-->
+
+    <h1>Comparador de Personagens</h1>
+    <p class="subtitulo"> Eleve seu poder e descubra qual é o personagem mais poderoso! </p>
+  </header>
+
+  <main class="container">
+    <!--parte principal do site, com introdução, cards e tabela comparativa-->
+    <section class="intro">
+      <h2>Como funciona</h2>
+      <p>
+        Este site mostra dois personagens lado a lado e uma tabela com atributos.
+        Você vai editar nomes, imagens e stats para criar sua própria comparação.
+      </p>
+    </section>
+
+    <section class="cards">
+      <!-- Card 1 ; criando uma sessão para separar o conteúdo-->
+      <article class="card">
+        <!-- para atribuir mudanças em elementos isolados-->
+        <img class="avatar" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQXBVXRNrT0oX7vTMauP7ghXuAXqK4vJuacBF8n7VwVbg&s" alt="Goku" />
+        <div class="card-conteudo">
+          <h3 class="nome">Goku (Dragon Ball)</h3>
+          <p class="frase">"Oi, eu sou o Goku"</p>
+
+          <ul class="tags">
+            <!-- Personalizar as características ou tags para o personagem-->
+            <li>Sayajin</li>
+            <li>Herói</li>
+            <li>Transformações</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="card">
+        <img class="avatar" src="https://i.pinimg.com/736x/c4/02/60/c402602b5ef9fc1adb6499c6a3115b0a.jpg" alt="Saitama" />
+        <div class="card-conteudo">
+          <h3 class="nome">Saitama (One Punch Man)</h3>
+          <p class="frase">"Resume em 20 palavras ou menos."</p>
+
+          <ul class="tags">
+            <li>Herói</li>
+            <li>Força absurda</li>
+            <li>Humor</li>
+          </ul>
+        </div>
+      </article>
+    </section>
+
+    <section class="comparacao">
+      <h2>Tabela comparativa</h2>
+
+      <div class="tabela-wrapper">
+        <table class="tabela">
+          <thead>
+            <tr>
+              <!--colunas-->
+              <th>Atributo</th>
+              <th>Personagem 1</th>
+              <th>Personagem 2</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <!--Elementos 1º personagem-->
+              <td>Poder</td>
+              <td>100</td>
+              <td>100</td>
+            </tr>
+            <tr>
+              <td>Velocidade</td>
+              <td>100</td>
+              <td>100</td>
+            </tr>
+            <tr>
+              <td>Resistência</td>
+              <td>90</td>
+              <td>100</td>
+            </tr>
+            <tr>
+              <td>Inteligência</td>
+              <td>35</td>
+              <td>30</td>
+            </tr>
+            <tr>
+              <td>Carisma</td>
+              <td>100</td>
+              <td>40</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      
+      </p>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <!-- Rodapé com créditos e informações adicionais -->
+    <p>Feito na Aula 2 - HTML e CSS | Curso Técnico Integrado</p>
+  </footer>
+</body>
+</html>
